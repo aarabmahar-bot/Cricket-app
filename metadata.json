@@ -1,0 +1,6 @@
+{
+  "name": "Azad Cricket Board (ACB)",
+  "description": "Official Cricket Management, Live Ball-by-Ball Scoring, Player & Team Analytics Platform",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
